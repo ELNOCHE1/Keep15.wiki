@@ -24,7 +24,7 @@
 
 1. Cloná el repositorio:
    ```bash
-   git clone https://github.com/tuusuario/keepit15.git
+   git clone https://github.com/ELNOCHE1/Keep15
    ```
 
 2. Abrí `index.html` en tu navegador o subilo a un hosting.
